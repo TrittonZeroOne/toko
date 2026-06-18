@@ -58,8 +58,8 @@ Proyek ini adalah platform e-commerce modern (Single Vendor) yang dibangun mengg
 2. Instal dependensi: `go mod tidy`.
 3. Buat file `.env` dan lengkapi kredensial:
    ```env
-   DB_DRIVER=mysql
-   DATABASE_URL=root:@tcp(127.0.0.1:3306)/toko?charset=utf8mb4&parseTime=True&loc=Local
+   DB_DRIVER=postgres
+   DATABASE_URL=postgresql://postgres.focmpcuckknxpemyifqe:[password]@aws-1-ap-south-1.pooler.supabase.com:6543/postgres?sslmode=require
    JWT_SECRET=your_secret_key
    
    MIDTRANS_SERVER_KEY=your_midtrans_server_key
